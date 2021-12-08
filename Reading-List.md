@@ -1,4 +1,4 @@
-# My software engineering related readings and listenings
+# My software engineering readings and listenings
 
 This is a collection of books, blogs, newsletters, and podcasts that I've read and listened to and would recommend to others.
 
